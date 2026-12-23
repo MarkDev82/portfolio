@@ -225,7 +225,7 @@ export const About = () => {
                         <Award className="w-3.5 h-3.5 text-neutral-500 group-hover/item:text-neutral-400 transition-colors duration-300" />
                         <div className="absolute inset-0 bg-white/0 group-hover/item:bg-white/10 blur-sm rounded-full scale-150 transition-all duration-300" />
                       </div>
-                      <span className="text-sm text-neutral-300 group-hover/item:text-neutral-100 transition-colors duration-300">{cert.name} ({cert.year})</span>
+                      <span className="text-sm text-neutral-300 group-hover/item:text-neutral-100 transition-colors duration-300">{cert.name}{cert.year && ` (${cert.year})`}</span>
                     </motion.div>
                   ))}
                   

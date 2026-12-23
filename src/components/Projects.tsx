@@ -35,6 +35,12 @@ export const Projects = () => {
     advanced: 'Avanzado'
   };
 
+  const statusLabels: Record<string, string> = {
+    completed: 'Done',
+    'in-progress': 'WIP',
+    active: 'Activo'
+  };
+
   const filteredProjects = filter === 'all' 
     ? projects 
     : projects.filter(project => project.category === filter);
@@ -83,7 +89,7 @@ export const Projects = () => {
                   ? 'border-neutral-800 text-neutral-500' 
                   : 'border-neutral-600 text-neutral-400'
               }`}>
-                {project.status === 'completed' ? 'Done' : 'WIP'}
+                {statusLabels[project.status]}
               </span>
             </div>
 
@@ -128,6 +134,17 @@ export const Projects = () => {
                 </motion.span>
               ))}
             </div>
+
+            {project.url && (
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-6 py-2 text-[10px] sm:text-xs font-mono uppercase tracking-[0.25em] text-neutral-400 hover:text-white transition-colors duration-300"
+              >
+                Visitar web ↗
+              </a>
+            )}
           </div>
         </Card>
       </motion.div>

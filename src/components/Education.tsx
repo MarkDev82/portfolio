@@ -213,7 +213,7 @@ export const Education = () => {
                         </div>
                         <div>
                           <h4 className="font-medium text-white text-sm">{cert.name}</h4>
-                          <p className="text-neutral-500 text-xs font-mono mt-0.5">{cert.year}</p>
+                          {cert.year && <p className="text-neutral-500 text-xs font-mono mt-0.5">{cert.year}</p>}
                         </div>
                       </div>
                     </Card>

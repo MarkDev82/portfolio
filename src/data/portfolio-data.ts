@@ -11,7 +11,7 @@ export const portfolioData: PortfolioData = {
     linkedin: "https://www.linkedin.com/in/markel-icedo-1010a5389/",
     title: "Desarrollador Web | Automatización | Bots",
     hero: {
-      description: "Estudiante de Administración de Sistemas Informáticos en Red. Desarrollo proyectos web, scripts de automatización y bots como complemento a la formación, profundizando en cada tecnología hasta entender cómo funciona por dentro.",
+      description: "Desarrollador de software y estudiante de ASIR. Hago webs, automatizaciones y herramientas, y me especializo en ciberseguridad. Soy el fundador de Everkeep, un proyecto para ayudar a pequeñas empresas a saber qué exponen en internet y corregirlo.",
       tagline: "Me interesa el código claro, mantenible y que resuelve problemas reales."
     }
   },
@@ -39,22 +39,18 @@ export const portfolioData: PortfolioData = {
       planned: [
         {
           name: "Oracle Certified Associate, Java SE 8 Programmer",
-          year: "2025-2026",
           category: "web"
         },
         {
           name: "Meta Front-End Developer (Coursera)",
-          year: "2025-2026",
           category: "web"
         },
         {
           name: "ISC2 Certified in Cybersecurity (CC)",
-          year: "2026",
           category: "security"
         },
         {
           name: "CompTIA Security+",
-          year: "2026",
           category: "security"
         }
       ],
@@ -121,52 +117,35 @@ export const portfolioData: PortfolioData = {
   projects: [
     {
       id: 1,
-      title: "E-Commerce de Hardware",
-      description: "Página web completa para empresa de distribución de componentes de hardware, con funcionalidad de tienda online y sistema de gestión de inventario.",
-      technologies: ["HTML5", "CSS3", "JavaScript"],
-      complexity: "intermediate",
+      title: "Everkeep",
+      description: "Ciberseguridad para pequeñas empresas. Proyecto propio, en marcha desde diciembre de 2026.",
+      technologies: ["Astro", "TypeScript", "Cloudflare"],
+      complexity: "advanced",
       features: [
-        "Sistema de cambio de idiomas (multi-language support)",
-        "Theme switcher (modo claro/oscuro)",
-        "Carrito de compras funcional con localStorage",
-        "Diseño responsive y optimizado"
+        "Análisis de exposición externa",
+        "Auditoría de seguridad para pymes",
+        "Web en español e inglés"
       ],
-      status: "completed",
-      category: "web"
+      status: "active",
+      category: "web",
+      url: "https://www.everkeep.es"
     },
     {
       id: 2,
-      title: "Digitalización para Restaurante",
-      description: "Propuesta integral de digitalización para restaurante, incluyendo presencia web, sistema de reservas, y análisis de costos con ROI detallado.",
-      technologies: ["HTML5", "CSS3", "JavaScript", "React"],
+      title: "Analizador de Ejecutables con Sandbox",
+      description: "Herramienta para analizar ejecutables en un entorno sandbox seguro, detectando posibles amenazas.",
+      technologies: ["Python", "Sandbox"],
       complexity: "intermediate",
       features: [
-        "Propuestas de precios realistas y escalables",
-        "Planes de implementación con fechas específicas",
-        "Gráficos interactivos para visualización de datos",
-        "Sistema de reservas simulado",
-        "Dashboard con métricas de negocio"
+        "Análisis de ejecutables",
+        "Entorno sandbox",
+        "Detección de amenazas"
       ],
       status: "completed",
-      category: "web"
+      category: "miscelaneo"
     },
     {
       id: 3,
-      title: "Sistema de Gestión Escolar",
-      description: "Herramienta web para automatización de tareas administrativas escolares, incluyendo control de asistencia y gestión de calendario.",
-      technologies: ["HTML5", "CSS3", "JavaScript", "React"],
-      complexity: "intermediate",
-      features: [
-        "Organizador de faltas de alumnos con alertas",
-        "Automatización de calendario académico",
-        "Sistema de notificaciones",
-        "Dashboard administrativo"
-      ],
-      status: "completed",
-      category: "web"
-    },
-    {
-      id: 4,
       title: "QuantumTracker",
       description: "Aplicación móvil nativa para Android para el seguimiento de entrenamientos, rutinas y suplementación deportiva, publicada en Google Play Store.",
       technologies: ["Java", "Kotlin", "Gradle", "Android SDK"],
@@ -182,21 +161,66 @@ export const portfolioData: PortfolioData = {
       category: "mobile"
     },
     {
+      id: 4,
+      title: "E-Commerce de Hardware",
+      description: "Página web completa para empresa de distribución de componentes de hardware, con funcionalidad de tienda online y sistema de gestión de inventario.",
+      technologies: ["HTML5", "CSS3", "JavaScript"],
+      complexity: "intermediate",
+      features: [
+        "Sistema de cambio de idiomas (multi-language support)",
+        "Theme switcher (modo claro/oscuro)",
+        "Carrito de compras funcional con localStorage",
+        "Diseño responsive y optimizado"
+      ],
+      status: "completed",
+      category: "web"
+    },
+    {
       id: 5,
+      title: "Digitalización para Restaurante",
+      description: "Propuesta integral de digitalización para restaurante, incluyendo presencia web, sistema de reservas, y análisis de costos con ROI detallado.",
+      technologies: ["HTML5", "CSS3", "JavaScript", "React"],
+      complexity: "intermediate",
+      features: [
+        "Propuestas de precios realistas y escalables",
+        "Planes de implementación con fechas específicas",
+        "Gráficos interactivos para visualización de datos",
+        "Sistema de reservas simulado",
+        "Dashboard con métricas de negocio"
+      ],
+      status: "completed",
+      category: "web"
+    },
+    {
+      id: 6,
+      title: "Sistema de Gestión Escolar",
+      description: "Herramienta web para automatización de tareas administrativas escolares, incluyendo control de asistencia y gestión de calendario.",
+      technologies: ["HTML5", "CSS3", "JavaScript", "React"],
+      complexity: "intermediate",
+      features: [
+        "Organizador de faltas de alumnos con alertas",
+        "Automatización de calendario académico",
+        "Sistema de notificaciones",
+        "Dashboard administrativo"
+      ],
+      status: "completed",
+      category: "web"
+    },
+    {
+      id: 7,
       title: "Probador y Creador de Contraseñas Seguras",
-      description: "Aplicación para generar y probar la fortaleza de contraseñas, implementando algoritmos de seguridad avanzados.",
+      description: "Aplicación para generar contraseñas y medir su resistencia.",
       technologies: ["Python"],
       complexity: "basic",
       features: [
         "Generación de contraseñas seguras",
-        "Análisis de fortaleza de contraseñas",
-        "Algoritmos de encriptación"
+        "Análisis de fortaleza de contraseñas"
       ],
       status: "completed",
       category: "miscelaneo"
     },
     {
-      id: 6,
+      id: 8,
       title: "Modelo de IA Local para Tareas Cotidianas",
       description: "Modelo de inteligencia artificial entrenado para ejecutarse localmente, utilizando el hardware personal para ayudar en tareas sencillas del día a día basado en patrones de conversación.",
       technologies: ["Python", "TensorFlow", "Machine Learning"],
@@ -210,7 +234,7 @@ export const portfolioData: PortfolioData = {
       category: "miscelaneo"
     },
     {
-      id: 7,
+      id: 9,
       title: "Automatización de Tareas Escolares en Python",
       description: "Conjunto de aplicaciones Python para automatizar tareas repetitivas en clase, incluyendo conversión entre bases numéricas y manejo de ASCII.",
       technologies: ["Python"],
@@ -219,20 +243,6 @@ export const portfolioData: PortfolioData = {
         "Conversión binario/hexadecimal/decimal",
         "Traductor y creador de ASCII",
         "Automatización de tareas escolares"
-      ],
-      status: "completed",
-      category: "miscelaneo"
-    },
-    {
-      id: 8,
-      title: "Analizador de Ejecutables con Sandbox",
-      description: "Herramienta para analizar ejecutables en un entorno sandbox seguro, detectando posibles amenazas.",
-      technologies: ["Python", "Sandbox"],
-      complexity: "intermediate",
-      features: [
-        "Análisis de ejecutables",
-        "Entorno sandbox",
-        "Detección de amenazas"
       ],
       status: "completed",
       category: "miscelaneo"
@@ -297,8 +307,8 @@ export const portfolioData: PortfolioData = {
           description: "Picos en momentos de mayor actividad"
         },
         {
-          metric: "15+ scripts únicos",
-          description: "Scripts funcionales nunca antes vistos en la comunidad"
+          metric: "15+ scripts propios",
+          description: "Desarrollados en Lua para el servidor"
         }
       ]
     },

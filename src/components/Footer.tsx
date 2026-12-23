@@ -87,7 +87,7 @@ export const Footer = () => {
                 <span className="text-neutral-500">.{personal.name.split(' ')[1]}</span>
               </motion.button>
               <p className="text-neutral-500 text-sm mb-5 max-w-md leading-[1.7]">
-                Estudiante de ASIR. Desarrollo web, automatización y bots.
+                Desarrollador de software y estudiante de ASIR. Webs, automatización y ciberseguridad.
               </p>
               <div className="flex items-center gap-2.5 text-neutral-500 text-xs font-mono">
                 <MapPin className="w-3 h-3" />

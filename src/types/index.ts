@@ -31,7 +31,7 @@ export interface Education {
 
 export interface Certification {
   name: string;
-  year: string;
+  year?: string;
   category: 'web' | 'security' | 'language';
 }
 
@@ -69,8 +69,9 @@ export interface Project {
   technologies: string[];
   complexity: 'basic' | 'intermediate' | 'advanced';
   features: string[];
-  status: 'completed' | 'in-progress';
+  status: 'completed' | 'in-progress' | 'active';
   category: string;
+  url?: string;
 }
 
 export interface Achievement {
