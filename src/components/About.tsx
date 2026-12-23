@@ -7,30 +7,12 @@ import { portfolioData } from '../data/portfolio-data';
 
 export const About = () => {
   const { personal, education } = portfolioData;
-  
-  const calculateCurrentAge = () => {
-    const today = new Date();
-    const birthDate = new Date(personal.birthYear, 6, 28);
-    const currentYear = today.getFullYear();
-    const currentMonth = today.getMonth();
-    const currentDay = today.getDate();
-    
-    let age = currentYear - personal.birthYear;
-    
-    if (currentMonth < 6 || (currentMonth === 6 && currentDay < 28)) {
-      age--;
-    }
-    
-    return age;
-  };
-  
-  const currentAge = calculateCurrentAge();
 
   const infoCards = [
     {
       icon: User,
       title: "Sobre mí",
-      content: `${currentAge} Años | Estudiante apasionado por la tecnología y la innovación.`,
+      content: "Estudiante apasionado por la tecnología y la innovación.",
     },
     {
       icon: MapPin,

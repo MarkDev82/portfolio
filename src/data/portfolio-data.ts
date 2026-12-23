@@ -4,7 +4,6 @@ export const portfolioData: PortfolioData = {
   // Personal Information
   personal: {
     name: "Markel Icedo",
-    birthYear: 2006,
     location: "Getxo, País Vasco / Euskadi, España",
     email: "icedo.markel@gmail.com",
     github: "https://github.com/MarkDev82",

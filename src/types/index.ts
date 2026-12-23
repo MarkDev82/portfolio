@@ -1,6 +1,5 @@
 export interface PersonalInfo {
   name: string;
-  birthYear: number;
   location: string;
   email: string;
   github: string;
