@@ -183,20 +183,6 @@ export const portfolioData: PortfolioData = {
     },
     {
       id: 5,
-      title: "Stresser para Redes Privadas",
-      description: "Herramienta escrita en Rust para probar la resistencia de aplicaciones web mediante stress testing en redes privadas, optimizada para máxima velocidad y eficiencia.",
-      technologies: ["Rust"],
-      complexity: "intermediate",
-      features: [
-        "Pruebas de carga en redes privadas",
-        "Optimización para alto rendimiento",
-        "Análisis de resistencia de aplicaciones web"
-      ],
-      status: "completed",
-      category: "miscelaneo"
-    },
-    {
-      id: 6,
       title: "Probador y Creador de Contraseñas Seguras",
       description: "Aplicación para generar y probar la fortaleza de contraseñas, implementando algoritmos de seguridad avanzados.",
       technologies: ["Python"],
@@ -210,7 +196,7 @@ export const portfolioData: PortfolioData = {
       category: "miscelaneo"
     },
     {
-      id: 7,
+      id: 6,
       title: "Modelo de IA Local para Tareas Cotidianas",
       description: "Modelo de inteligencia artificial entrenado para ejecutarse localmente, utilizando el hardware personal para ayudar en tareas sencillas del día a día basado en patrones de conversación.",
       technologies: ["Python", "TensorFlow", "Machine Learning"],
@@ -224,7 +210,7 @@ export const portfolioData: PortfolioData = {
       category: "miscelaneo"
     },
     {
-      id: 8,
+      id: 7,
       title: "Automatización de Tareas Escolares en Python",
       description: "Conjunto de aplicaciones Python para automatizar tareas repetitivas en clase, incluyendo conversión entre bases numéricas y manejo de ASCII.",
       technologies: ["Python"],
@@ -238,21 +224,7 @@ export const portfolioData: PortfolioData = {
       category: "miscelaneo"
     },
     {
-      id: 9,
-      title: "Keylogger con Encriptación SHA",
-      description: "Modelo de keylogger implementado con encriptación SHA para monitoreo y protección contra amenazas similares.",
-      technologies: ["Python", "SHA Encryption"],
-      complexity: "intermediate",
-      features: [
-        "Registro de teclas con encriptación",
-        "Protección contra amenazas",
-        "Monitoreo seguro"
-      ],
-      status: "completed",
-      category: "miscelaneo"
-    },
-    {
-      id: 10,
+      id: 8,
       title: "Analizador de Ejecutables con Sandbox",
       description: "Herramienta para analizar ejecutables en un entorno sandbox seguro, detectando posibles amenazas.",
       technologies: ["Python", "Sandbox"],
